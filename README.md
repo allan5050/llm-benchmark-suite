@@ -337,7 +337,54 @@ This is an open-source benchmarking tool. Feel free to:
 
 ## 📝 License
 
-MIT License - Use freely for your projects
+**MIT License**
+
+Copyright (c) 2024 Allan Nevala
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+### What This Means for You
+
+The MIT License is one of the most permissive open source licenses available. It means:
+
+✅ **You can:**
+- Use this code for any purpose (commercial, personal, educational)
+- Modify and adapt the code to your needs
+- Distribute copies of the code
+- Use it in proprietary software
+- Sublicense it under different terms
+
+❌ **You must:**
+- Include the original copyright notice and license text
+- Include a disclaimer of warranty
+
+🔄 **You don't need to:**
+- Make your modifications open source
+- Pay any fees
+- Get permission from the author
+- Include the original source code
+
+This makes the LLM Benchmark Suite ideal for:
+- **Research projects** - Academic and commercial research
+- **Commercial applications** - Building products and services
+- **Educational use** - Learning and teaching
+- **Personal projects** - Experimentation and development
 
 ## 🙏 Acknowledgments
 
