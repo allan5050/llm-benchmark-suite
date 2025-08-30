@@ -1,0 +1,28 @@
+Pohjoinen Pankki
+
+DEMO
+
+Tilinomistaja: Liisa Virtanen Kuolinpesä
+Henkilötunnus: xxxxxx-xxxx
+Tilinumero (IBAN): FI21 4808 0010 0123 45
+BIC: POPFFI22
+Kuolinpäivä: 15.01.2025
+Tiliotejakso: 01.01.2025 - 15.01.2025
+
+
+Päivämäärä     Tapahtuma              Viite             Summa       Saldo
+02.01.2025     Eläke - KELA           RF32 1234 5678    +1 450,00   15 450,00
+05.01.2025     K-Supermarket Kamppi   RF45 8765 4321    -85,60      15 364,40
+10.01.2025     Helsingin Energia      RF89 9876 5432    -124,50     15 239,90
+
+
+Saldo kuolinpäivänä 15.01.2025: 15 239,90 EUR
+
+
+
+Pohjoinen Pankki
+Mannerheimintie 123
+00100 Helsinki
+Puh: 0100 1234
+www.pohjoinenpankki.fi
+
